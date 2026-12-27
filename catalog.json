@@ -1,0 +1,112 @@
+{
+ "builtAt": "2026-12-27T18:38:35.795Z",
+ "theme": "minimal",
+ "shop": {
+  "name": "newlook men",
+  "logo": "",
+  "description": "",
+  "phone": "0558316557",
+  "email": "nassermedjadji12@gmail.com",
+  "address": "cite douzi 3",
+  "city": "Bab Ezzouar",
+  "wilaya": "16 - Alger",
+  "currency": "DZD",
+  "language": "ar",
+  "hours": [],
+  "social": {},
+  "mapUrl": "",
+  "couriers": [
+   "Yalidine",
+   "ZR Express",
+   "Maystro Delivery",
+   "Noest Express",
+   "Guepex",
+   "World Express",
+   "Procolis",
+   "EMS Algérie Poste"
+  ],
+  "features": {
+   "orderForm": true,
+   "whatsappOrder": true,
+   "cart": true,
+   "homeDelivery": true,
+   "officeDelivery": true,
+   "noteField": true,
+   "trustBar": true,
+   "coupons": false,
+   "fewLeft": true
+  },
+  "delivery": {
+   "home": null,
+   "office": null,
+   "freeOver": null,
+   "wilayas": []
+  },
+  "tracking": {
+   "facebook": "",
+   "tiktok": "",
+   "snapchat": "",
+   "google": ""
+  },
+  "sizeGuides": [],
+  "hero": {
+   "image": "",
+   "photo": "",
+   "title": "",
+   "subtitle": ""
+  },
+  "pages": {
+   "about": "",
+   "returns": "# Échange\n\nVous pouvez échanger un article contre une autre taille ou couleur dans les 7 jours suivant sa réception, s'il est dans son état d'origine : non porté, non lavé, avec ses étiquettes et son emballage.\n\nL'échange se fait selon la disponibilité de la taille ou couleur demandée chez newlook men.\n\n# Retour\n\nVous pouvez retourner un article dans les 7 jours suivant sa réception s'il est arrivé abîmé ou différent de votre commande (autre taille, couleur ou modèle).\n\nDans ce cas, newlook men prend en charge les frais de livraison et échange l'article ou le rembourse.\n\n# Articles non repris\n\nSous-vêtements, maillots de bain et accessoires personnels pour des raisons d'hygiène ; articles soldés, sauf s'ils sont arrivés abîmés.\n\n# Frais de retour\n\nSi le retour ou l'échange est à votre initiative (changement d'avis ou de taille), les frais de livraison sont à votre charge.\n\n# Comment demander un retour ou un échange\n\nContactez-nous au nassermedjadji12@gmail.com en indiquant votre nom, votre téléphone et l'article concerné. Nous vous rappelons pour l'organiser.",
+   "terms": "# Présentation\n\nCe site appartient à newlook men. Commander sur ce site vaut acceptation de ces conditions.\n\n# Prix\n\nLes prix sont affichés en dinars algériens (DA). Les frais de livraison sont indiqués avant la confirmation et s’ajoutent au prix des articles.\n\n# Commande et confirmation\n\nAprès l'envoi de votre commande, newlook men vous appelle pour la confirmer. Aucune commande n'est expédiée avant cette confirmation.\n\nLa boutique peut annuler une commande si vous êtes injoignable ou si l’article est épuisé, en vous en informant.\n\n# Paiement\n\nPaiement en espèces à la livraison, au livreur ou au bureau de la société de livraison. Aucun paiement n'est demandé à l'avance sur le site.\n\n# Photos et tailles\n\nNous veillons à ce que les photos, couleurs et tailles correspondent à l’article ; une légère différence de couleur peut apparaître selon l’écran.\n\n# Contact\n\nPour toute question : nassermedjadji12@gmail.com.",
+   "privacy": "# Ce que nous recueillons\n\nLors d’une commande, seulement ce qui est nécessaire pour vous livrer : nom, téléphone, wilaya, commune et adresse pour une livraison à domicile.\n\n# Pourquoi\n\nCes informations servent uniquement à confirmer votre commande par téléphone et à la remettre au livreur. Elles ne sont ni vendues ni transmises à des tiers.\n\n# Conservation\n\nnewlook men garde votre commande dans le logiciel de la boutique pour suivre la livraison et les retours. Le site ne garde aucun mot de passe ni carte bancaire.\n\n# Statistiques\n\nLe site compte les visites des pages sans vous identifier et sans votre adresse.\n\n# Vos droits\n\nVous pouvez demander à consulter ou supprimer vos informations en nous contactant au nassermedjadji12@gmail.com.",
+   "shipping": "# Où livrons-nous\n\nDans les wilayas proposées dans le formulaire de commande, à domicile ou au bureau de la société de livraison selon votre choix.\n\n# Prix\n\nLe prix de livraison est affiché dans le formulaire selon la wilaya et le mode de livraison, avant la confirmation.\n\n# Délai\n\nEn général 2 à 7 jours ouvrables après la confirmation, selon la wilaya et la société de livraison.\n\n# À la réception\n\nVous payez en espèces à la réception. Vérifiez le colis devant le livreur ; en cas de problème, contactez-nous aussitôt au nassermedjadji12@gmail.com.\n\n# Colis non retirés\n\nSi vous refusez le colis sans raison ou restez injoignable, newlook men peut refuser vos prochaines commandes."
+  },
+  "branches": []
+ },
+ "categories": [
+  {
+   "id": "fb5f3768-fce2-4818-a542-08902e1a9c1a",
+   "name": "Jeans",
+   "count": 1,
+   "image": "",
+   "photo": ""
+  }
+ ],
+ "products": [
+  {
+   "id": "2e158eb1-6b41-4dae-9317-3b16a59c6e88",
+   "name": "JEANS LEVIS",
+   "description": "",
+   "categoryId": "fb5f3768-fce2-4818-a542-08902e1a9c1a",
+   "brand": "Bershka",
+   "gender": "",
+   "season": "",
+   "collection": "",
+   "price": 9000,
+   "salePrice": null,
+   "images": [],
+   "variants": [
+    {
+     "color": "Noir",
+     "colorCode": "",
+     "size": "",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "Bleu",
+     "colorCode": "",
+     "size": "",
+     "price": null,
+     "available": true,
+     "few": false
+    }
+   ],
+   "available": true,
+   "few": false,
+   "createdAt": "2026-12-27 18:06:39"
+  }
+ ]
+}
