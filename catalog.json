@@ -1,5 +1,5 @@
 {
- "builtAt": "2026-12-27T18:38:35.795Z",
+ "builtAt": "2026-12-27T18:50:11.680Z",
  "theme": "minimal",
  "shop": {
   "name": "newlook men",
@@ -88,17 +88,113 @@
    "images": [],
    "variants": [
     {
-     "color": "Noir",
+     "color": "أسود",
      "colorCode": "",
-     "size": "",
+     "size": "XS",
      "price": null,
      "available": true,
      "few": false
     },
     {
-     "color": "Bleu",
+     "color": "أسود",
      "colorCode": "",
-     "size": "",
+     "size": "S",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أسود",
+     "colorCode": "",
+     "size": "M",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أسود",
+     "colorCode": "",
+     "size": "L",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أسود",
+     "colorCode": "",
+     "size": "XL",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أسود",
+     "colorCode": "",
+     "size": "XXL",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أسود",
+     "colorCode": "",
+     "size": "XXXL",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أزرق",
+     "colorCode": "",
+     "size": "XS",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أزرق",
+     "colorCode": "",
+     "size": "S",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أزرق",
+     "colorCode": "",
+     "size": "M",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أزرق",
+     "colorCode": "",
+     "size": "L",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أزرق",
+     "colorCode": "",
+     "size": "XL",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أزرق",
+     "colorCode": "",
+     "size": "XXL",
+     "price": null,
+     "available": true,
+     "few": false
+    },
+    {
+     "color": "أزرق",
+     "colorCode": "",
+     "size": "XXXL",
      "price": null,
      "available": true,
      "few": false
